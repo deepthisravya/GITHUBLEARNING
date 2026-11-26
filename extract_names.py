@@ -8,3 +8,4 @@ for i in range(len(firstname_df)):
     first = firstname_df.iloc[i, 0]
     last = lastname_df.iloc[i, 0]
     print(f"First name is: {first}, Last Name is: {last}")
+    print(f"********************************************")
